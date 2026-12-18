@@ -1,3 +1,5 @@
+# My work GitHub is not for sale neither monetized. Making it public is the only way for me to ask for feedback and more ideas. I recommend Github to update its policies and allow private public domains perhaps. 
+
 # Building code illustrator
 
 An interactive 3D reference for HVAC code requirements on a sample house and a 4-story apartment building.
