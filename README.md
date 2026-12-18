@@ -12,4 +12,4 @@ On iPhone, open the link in Safari, tap Share, then Add to Home Screen. After th
 
 Requirements are paraphrased, not quoted; the exact wording is copyrighted by ICC, IAPMO, UL and ASHRAE. Each card links to where the text can be read. Always confirm against the edition and amendments your jurisdiction has adopted.
 
-disclaimer: My work GitHub is not for sale neither monetized. Making it public is the only way for me to ask for feedback and more ideas. I recommend Github to update its policies and allow private public domains perhaps. 
+disclaimer: My work GitHub is not for sale neither monetized. Making it public is the only way for me to test my ideas and personal tools. I recommend Github to update its policies and allow private public domains perhaps.
